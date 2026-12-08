@@ -1,13 +1,17 @@
+#workflow
 name: Hello Workflow
-
+# On tell when the workflow should run
 on:
   push:
   workflow_dispatch:
-
+  
+# Job tells what the workflow should do, there can be one or more the one jobs.
 jobs:
+ # 1st Job give indentation
   hello:
+    # Creates an Ephermal
     runs-on: ubuntu-latest
 
     steps:
       - name: Print Hello
-        run: echo "Hello"
+        run: echo "Assalamualaikum warahmatullahi wabarakatuh"
